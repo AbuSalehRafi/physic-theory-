@@ -1,0 +1,8 @@
+{
+  "name": "PhysicsLab 3D — Work, Energy & Momentum",
+  "description": "Interactive 3D university physics presentation exploring Work, Energy, Conservation Laws, Momentum, and Impulse with real-time Three.js simulations and photo-to-video animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
